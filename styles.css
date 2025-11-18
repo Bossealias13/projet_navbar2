@@ -31,4 +31,45 @@
     text-decoration: none;
     color: #FFFFFF;
     font-size: 1.2rem;
+    font-weight: 500;
+}
+.nav-list a[aria-current="page"] {
+    color: #FF1493;
+    text-decoration: underline;
+}
+.burger_toggle {
+    display: none;
+}
+@media (max-width:928px) {
+
+    .logo_burger {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo_burger label {
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+        gap: 5px;
+
+    }
+    .logo_burger span.toggle {
+        width: 25px;
+        height: 3px;
+        background-color: #FFFFFF;
+    }
+    .nav-list {
+        display: none;
+    }
+    .navbar {
+        display: block;
+        padding: 30px 18px 30px 8px;
+    }
+    #check:checked + .navbar-nav .nav-list {
+        display: flex;
+        flex-direction: column;
+        padding-top: 40px;
+        align-items: center;
+    }
 }
